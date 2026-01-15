@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+.cv {
+    width: 300px;
+    margin: 50px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
