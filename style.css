@@ -1,11 +1,11 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: Comic Sans;
     background-color: #eeeeee;
 }
 
 .cv {
-    width: 300px;
-    margin: 50px auto;
+    width: 700px;
+    margin: 10px auto;
     background: white;
     padding: 15px;
     border-radius: 5px;
